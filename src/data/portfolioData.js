@@ -161,14 +161,14 @@ export const portfolioData = {
     {
       organization: "IGNITE SKYLABS",
       location: "Pondicherry",
-      role: "Embedded Systems Internship",
-      period: "October 2023 – March 2024",
-      summary: "Gained comprehensive hands-on exposure to embedded systems engineering, microcontroller firmware implementation, and circuit troubleshooting.",
+      role: "Graphic Design Intern",
+      period: "Oct 2023 – Mar 2024",
+      summary: "Worked on creative design and digital content development, exploring visual concepts, layouts, colours, and creative workflows.",
       highlights: [
-        "Worked on practical embedded systems projects and hardware-software interfacing.",
-        "Gained hands-on exposure to project development, circuit testing, and system verification.",
-        "Participated in collaborative technical activities and contributed to assigned prototyping tasks.",
-        "Strengthened practical understanding of embedded microcontrollers, sensors, and actuator controls."
+        "Worked on creative design and digital content development.",
+        "Explored visual concepts, layouts, colours, and design elements.",
+        "Gained exposure to digital design tools and creative workflows.",
+        "Developed an understanding of visual communication and content presentation."
       ]
     }
   ],

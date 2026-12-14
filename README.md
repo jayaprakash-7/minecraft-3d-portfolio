@@ -30,7 +30,7 @@ An immersive, real-time, Minecraft-inspired 3D personal portfolio for **Jayaprak
     3. *Pendulum-Based Solar Tracker (SIH 2024)*
     4. *Line-Following Robot with Obstacle Avoidance (Arduino UNO)*
     5. *Hackathon Pavilion (Smart India Hackathon 2024 & Tata InnoVent 2025)*
-  - **Experience & Training Hub**: Dedicated zone for IGNITE SKYLABS embedded internship and CFRSI Generative AI coursework.
+  - **Experience & Training Hub**: Dedicated zone for IGNITE SKYLABS graphic design internship and CFRSI Generative AI coursework.
   - **Nether Comms Portal**: Glowing obsidian portal with purple particle swirling vortex and contact triggers.
 - **Minecraft 9-Slot Hotbar & HUD**:
   - Slot 1: ⛏ Pickaxe (Mine blocks)
